@@ -1,6 +1,6 @@
 # Welcome to the ActiveDirectoryDsc wiki
 
-<sup>*SqlServerDsc release v#.#.#*</sup>
+<sup>*SqlServerDsc release 14.0.0*</sup>
 
 Here you will find all the information you need to make use of the SqlServerDsc
 DSC resources in the latest release. This includes details of the resources
@@ -42,3 +42,4 @@ The SqlServerDsc module requires PowerShell v5.0 or higher.
 Optionally the PowerShell Module [_SqlServer_]((http://www.powershellgallery.com/packages/SqlServer))
 can be installed which then will be used instead of the PowerShell module
 _SQLPS_ that is installed with SQL Server.
+
