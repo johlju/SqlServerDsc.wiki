@@ -13,9 +13,7 @@
 | **RestartService** | Write | Boolean | If set to $true then SQL Server and dependent services will be restarted if a change to the configuration is made. The default value is $false. ||
 | **RestartTimeout** | Write | UInt16 | Timeout value for restarting the SQL Server services. The default value is 120 seconds. ||
 
-## Description
-
-## DEPRECATION NOTICE
+# DEPRECATION NOTICE
 
 The `SqlServerNetwork` DSC resource is **DEPRECATED**. The resource
 is replaced by the resources `SqlServerProtocol` and `SqlServerProtocolTcpIp`.
