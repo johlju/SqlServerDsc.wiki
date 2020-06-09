@@ -9,9 +9,7 @@
 | **Name** | Key | String | The name of the endpoint. ||
 | **State** | Write | String | The state of the endpoint. Valid states are Started, Stopped or Disabled. Default value is 'Started'. |Started, Stopped, Disabled|
 
-## Description
-
-## DEPRECATION NOTICE
+# DEPRECATION NOTICE
 
 The `SqlServerEndpointState` DSC resource is **DEPRECATED**. The resource
 is replaced by a property in the resource `SqlServerEndpoint`.

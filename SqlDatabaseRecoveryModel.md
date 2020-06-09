@@ -9,9 +9,7 @@
 | **RecoveryModel** | Required | String | The recovery model to use for the database. |Full, Simple, BulkLogged|
 | **ServerName** | Write | String | The host name of the SQL Server to be configured. Default value is $env:COMPUTERNAME. ||
 
-## Description
-
-## DEPRECATION NOTICE
+# DEPRECATION NOTICE
 
 The `SqlDatabaseRecoveryModel` DSC resource is **DEPRECATED**. The resource
 is replaced by a property in the resource `SqlDatabase`.

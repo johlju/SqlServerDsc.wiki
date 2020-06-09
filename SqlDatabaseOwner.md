@@ -9,9 +9,7 @@
 | **ServerName** | Write | String | The host name of the SQL Server to be configured. ||
 | **InstanceName** | Key | String | The name of the SQL instance to be configured. ||
 
-## Description
-
-## DEPRECATION NOTICE
+# DEPRECATION NOTICE
 
 The `SqlDatabaseOwner` DSC resource is **DEPRECATED**. The resource is
 replaced by a property in the resource `SqlDatabase`.
