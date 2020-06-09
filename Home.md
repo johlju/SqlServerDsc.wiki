@@ -1,6 +1,6 @@
-# Welcome to the ActiveDirectoryDsc wiki
+# Welcome to the SqlServerDsc wiki
 
-<sup>*SqlServerDsc release v14.0.0*</sup>
+<sup>*SqlServerDsc v14.0.0*</sup>
 
 Here you will find all the information you need to make use of the SqlServerDsc
 DSC resources in the latest release. This includes details of the resources
