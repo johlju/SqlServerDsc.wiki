@@ -1,5 +1,7 @@
 # SqlServerDsc Module
  
+- [_Footer](_Footer)
+- [_Sidebar](_Sidebar)
 - [Home](Home)
 - [SqlAG](SqlAG)
 - [SqlAGDatabase](SqlAGDatabase)
