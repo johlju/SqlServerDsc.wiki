@@ -4,7 +4,7 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | The name of the availability group. ||
+| **Name** | Key | String | Specifies the name of the availability group. ||
 | **ServerName** | Required | String | Hostname of the SQL Server to be configured. ||
 | **InstanceName** | Key | String | Name of the SQL instance to be configured. ||
 | **Ensure** | Write | String | Specifies if the availability group should be present or absent. Default is Present. |Present, Absent|
