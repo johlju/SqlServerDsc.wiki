@@ -5,7 +5,6 @@
 
 ## Resources
 
-- Resources
 - [SqlAG](SqlAG)
 - [SqlAGDatabase](SqlAGDatabase)
 - [SqlAgentAlert](SqlAgentAlert)
