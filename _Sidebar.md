@@ -1,6 +1,9 @@
 # SqlServerDsc Module
  
 - [Home](Home)
+
+## Resources
+
 - Resources
   - [SqlAG](SqlAG)
   - [SqlAGDatabase](SqlAGDatabase)
