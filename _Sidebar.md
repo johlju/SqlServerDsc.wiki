@@ -1,7 +1,8 @@
 # SqlServerDsc Module
  
 - [Home](Home)
-- [SqlAG](SqlAG)
+- Resources
+  - [SqlAG](SqlAG)
 - [SqlAGDatabase](SqlAGDatabase)
 - [SqlAgentAlert](SqlAgentAlert)
 - [SqlAgentFailsafe](SqlAgentFailsafe)
